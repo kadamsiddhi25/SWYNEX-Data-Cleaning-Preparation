@@ -1,52 +1,60 @@
 # Employee Salary Data Cleaning and Preparation
 
 ## 📌 Project Overview
-This project focuses on cleaning and preparing an Employee Salary Dataset to make it suitable for further data analysis.
 
-The dataset contains employee information such as department, experience, education level, age, gender, city, and monthly salary.
+This project focuses on cleaning and preparing an Employee Salary Dataset using Python. The main goal is to improve data quality by identifying and handling missing values, duplicate records, inconsistent data, and incorrect data types.
 
-The main objective of this project is to organise the raw employee data, check data quality, and prepare a clean dataset for analysis.
+The cleaned dataset can be used for further analysis and to generate meaningful insights about employee salaries, departments, education levels, and work experience.
 
 ## 🎯 Project Objectives
-- Understand the structure of the employee salary dataset.
+
+- Understand the structure and characteristics of the raw dataset.
 - Identify missing and duplicate values.
-- Check data types and data consistency.
-- Clean and organise employee records.
-- Prepare a structured dataset for further analysis.
+- Check and correct data types.
+- Verify employee ID uniqueness.
+- Maintain consistency in categorical and numerical data.
+- Create a clean and structured dataset for future analysis.
 
-## 📂 Dataset Information
+## 📂 Dataset Description
 
-The cleaned dataset contains **50 rows and 9 columns**.
+The project uses an Employee Salary Dataset containing information about employees, their professional backgrounds, and monthly salaries.
 
-### Column Description
+**Dataset Details:**
+- Total Records: 50
+- Total Columns: 9
+- File Format: CSV
+
+### Column Information
 
 | Column Name | Description |
 |---|---|
-| EmployeeID | Unique identification number of employees |
+| EmployeeID | Unique employee identification number |
 | Name | Employee name |
-| Department | Department where the employee works |
+| Department | Employee's working department |
 | Experience_Years | Total years of work experience |
-| Education_Level | Employee's educational qualification |
+| Education_Level | Employee's education qualification |
 | Age | Employee's age |
 | Gender | Employee's gender |
 | City | Employee's city |
 | Monthly_Salary | Employee's monthly salary |
 
-## 🛠️ Data Cleaning and Preparation
+## 🛠️ Data Cleaning Process
 
-The following data quality checks were performed on the cleaned dataset:
+The following steps were performed during data cleaning and preparation:
 
-- Checked for missing values.
-- Checked for duplicate records.
-- Verified employee ID uniqueness.
-- Checked column names and data types.
-- Reviewed categorical columns for consistency.
-- Verified that numerical columns contain appropriate numeric values.
+1. **Data Loading:** Imported the dataset using Pandas.
+2. **Data Inspection:** Examined dataset structure, columns, and data types.
+3. **Missing Value Check:** Identified and checked missing values.
+4. **Duplicate Check:** Checked for duplicate records.
+5. **Employee ID Validation:** Verified that employee IDs were unique.
+6. **Data Type Validation:** Checked numerical and categorical data types.
+7. **Data Consistency:** Reviewed column names and categorical values.
+8. **Final Dataset Preparation:** Prepared and exported the cleaned dataset into CSV format.
 
-## 📊 Dataset Summary
+## 📊 Final Dataset Summary
 
 | Metric | Result |
-|---|---|
+|---|---:|
 | Total Records | 50 |
 | Total Columns | 9 |
 | Missing Values | 0 |
@@ -56,31 +64,48 @@ The following data quality checks were performed on the cleaned dataset:
 | Cities | 5 |
 | Education Levels | 4 |
 
-## 📈 Key Dataset Insights
+## 📈 Key Insights
 
 - Employee ages range from 22 to 57 years.
 - Work experience ranges from 1 to 19 years.
 - Monthly salaries range from 28,420 to 149,123.
+- Employees belong to 5 different departments.
 - The dataset includes employees from 5 different cities.
-- The dataset contains 5 departments: Finance, HR, IT, Marketing, and Operations.
+- The dataset contains 4 different education levels.
+
+## 💻 Tools and Technologies Used
+
+- **Python:** Programming language used for data cleaning.
+- **Pandas:** Data manipulation and cleaning.
+- **NumPy:** Numerical operations.
+- **Google Colab:** Environment used to perform data cleaning.
+- **GitHub:** Project storage and documentation.
 
 ## 📁 Project Files
 
-- `cleaned_employee_salary.csv` – Final cleaned employee salary dataset.
-- `README.md` – Project documentation.
+| File Name | Description |
+|---|---|
+| `employee_salary_dataset.csv` | Original raw dataset |
+| `cleaned_employee_salary.csv` | Final cleaned dataset |
+| `swynex_data_cleaning_preparation.ipynb` | Jupyter Notebook containing the cleaning process |
+| `README.md` | Project documentation |
 
-## 💻 Tools and Technologies
+## 🚀 Project Outcome
 
-- python
-- pandas
-- google collab
-- NumPy
+Successfully cleaned and prepared the Employee Salary Dataset containing 50 employee records and 9 columns.
 
-## 🚀 Conclusion
+The final dataset has:
+- No missing values.
+- No duplicate records.
+- No duplicate employee IDs.
+- Structured columns and validated data types.
 
-The employee salary dataset has been checked and prepared for further analysis. The final dataset contains 50 employee records with 9 columns and no missing or duplicate records.
+This project demonstrates the importance of data cleaning and preparation in the data analysis process. It also provides practical experience in using Python, Pandas, and NumPy to improve data quality.
 
-This project demonstrates the importance of data cleaning and preparation in improving data quality and making datasets ready for analysis.
+## 👩‍💻 Author
 
+**Siddhi Kadam**
 
-GitHub: Add your GitHub profile link here.
+GitHub Profile: https://github.com/kadamsiddhi25
+
+**Project:** SWYNEX – Data Cleaning and Preparation
