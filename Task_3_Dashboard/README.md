@@ -1,9 +1,11 @@
 Employee Salary Analysis Dashboard – SWYNEX Internship
 
-Project Overview
+Project Overview:
+
 This project is part of my SWYNEX internship. It focuses on building an interactive Employee Salary Analysis Dashboard using Microsoft Power BI.
 
-Dataset
+Dataset:
+
 The dashboard uses a cleaned employee salary dataset containing 50 employee records and 9 columns.
 
 The dataset includes:
@@ -46,7 +48,8 @@ Learning Outcomes
 - Using slicers and filters
 - Building an analytical dashboard
 
-Internship
+Internship:
+
 Completed as part of my SWYNEX internship task.
 
 
